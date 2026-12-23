@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "algorithmVersion": "AIL-BT v2.0",
+  "exportedAt": "2026-12-23T06:15:13.962Z",
+  "source": "https://aileaderboard.io",
+  "license": "CC-BY-SA-4.0",
+  "codeLicense": "GPL-3.0-only",
+  "counts": {
+    "models": 626,
+    "benchmarks": 402,
+    "activeBenchmarks": 283,
+    "excludedBenchmarks": 41,
+    "sparseBenchmarks": 78,
+    "scores": 15410,
+    "evaluatedModels": 594,
+    "usedBenchmarks": 283,
+    "usedFamilies": 191,
+    "usedObservations": 14576,
+    "overallFullCoverageCount": 180,
+    "overallNearFullCoverageCount": 325,
+    "overallBroadCoverageCount": 378
+  }
+}

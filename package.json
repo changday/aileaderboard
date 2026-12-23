@@ -1,0 +1,15 @@
+{
+  "name": "aileaderboard-methodology",
+  "version": "2.0.0",
+  "type": "module",
+  "private": false,
+  "description": "Open methodology, benchmark score dataset, and AIL-BT v2.0 ranking algorithm for AI Leaderboard (aileaderboard.io).",
+  "license": "(GPL-3.0-only AND CC-BY-SA-4.0)",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "compute": "node algorithm/compute.ts",
+    "test": "node --test algorithm/ail-bt.test.ts"
+  }
+}

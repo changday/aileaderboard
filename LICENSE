@@ -1,0 +1,27 @@
+AI Leaderboard — Methodology, Data & Algorithm Dual License
+============================================================
+
+This repository is licensed under two licenses by directory/content type:
+
+1. Algorithm Code (algorithm/)
+   License: GNU General Public License v3.0 (SPDX: GPL-3.0-only)
+   URL:     https://www.gnu.org/licenses/gpl-3.0.html
+   Text:    See LICENSE-CODE for the full legal text.
+
+2. Data & Documentation (data/, README.md, README.zh-CN.md, METHODOLOGY.md)
+   License: Creative Commons Attribution-ShareAlike 4.0 International
+            (SPDX: CC-BY-SA-4.0)
+   URL:     https://creativecommons.org/licenses/by-sa/4.0/
+   Text:    See LICENSE-DATA for the full legal text.
+
+Compatibility & Attribution
+---------------------------
+- Creative Commons officially designates GPL-3.0 as one-way compatible with
+  CC BY-SA 4.0 (adaptations of CC BY-SA 4.0 material may be released under
+  GPL-3.0, though not vice versa).
+  See: https://creativecommons.org/compatiblelicenses
+- When reusing, citing, or redistributing this methodology, code, or curated
+  dataset compilation, please attribute AI Leaderboard (https://aileaderboard.io).
+- Third-party benchmark names, model names, and primary source evaluation
+  results remain the property of their respective authors, laboratories, and
+  evaluation organizations.

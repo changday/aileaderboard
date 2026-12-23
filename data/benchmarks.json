@@ -1,0 +1,6153 @@
+[
+  {
+    "slug": "aa-analyst-agent",
+    "shortName": "AA-AnalystAgent",
+    "family": "aa-analyst-agent",
+    "category": "Professional",
+    "subcategory": "Data Analysis",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.4,
+      "professional": 0.6
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/aa-analyst-agent"
+  },
+  {
+    "slug": "aa-briefcase",
+    "shortName": "AA-Briefcase",
+    "family": "aa-briefcase",
+    "category": "Professional",
+    "subcategory": "Office & Business",
+    "metricUnit": "Elo",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase"
+  },
+  {
+    "slug": "aa-briefcase-rubric",
+    "shortName": "AA-Briefcase Rubric",
+    "family": "aa-briefcase",
+    "category": "Professional",
+    "subcategory": "Office & Business",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 0.6,
+      "agentic": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://artificialanalysis.ai/evaluations/briefcase",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/briefcase"
+  },
+  {
+    "slug": "aa-calendarbench",
+    "shortName": "AA-CalendarBench",
+    "family": "aa-calendarbench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.65,
+      "professional": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://artificialanalysis.ai/evaluations/aa-calendarbench",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/aa-calendarbench"
+  },
+  {
+    "slug": "aa-coding-agent-index-historical-pre-v1-4",
+    "shortName": "AA Coding Agent Index (historical, pre-v1.4)",
+    "family": "aa-coding-agent-index-historical-pre-v1-4",
+    "category": "Coding",
+    "subcategory": "Coding Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "aa-coding-agent-index-v1-4",
+    "shortName": "AA Coding Agent Index v1.4 (Codex)",
+    "family": "aa-coding-agent-index-v1-4",
+    "category": "Coding",
+    "subcategory": "Coding Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/agents/coding-agents/comparisons/codex-vs-grok-build"
+  },
+  {
+    "slug": "aa-coding-agent-index-v1-5",
+    "shortName": "AA Coding Agent Index v1.5",
+    "family": "aa-coding-agent-index-v1-5",
+    "category": "Coding",
+    "subcategory": "Coding Indices",
+    "metricUnit": "index points",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/agents/coding-agents"
+  },
+  {
+    "slug": "aa-coding-agent-index-v2-0",
+    "shortName": "AA Coding Agent Index v2.0",
+    "family": "aa-coding-agent-index-v2-0",
+    "category": "Coding",
+    "subcategory": "Coding Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/agents/coding-agents"
+  },
+  {
+    "slug": "aa-coding-v1-4-codex-cost-per-task",
+    "shortName": "AA Coding v1.4 Codex — Cost per task",
+    "family": "aa-coding-v1-4-codex-cost-per-task",
+    "category": "Coding",
+    "subcategory": "Coding Indices",
+    "metricUnit": "",
+    "metricDirection": "lower",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "aa-coding-v1-4-codex-deepswe",
+    "shortName": "AA Coding v1.4 Codex — DeepSWE",
+    "family": "aa-coding-v1-4-codex-deepswe",
+    "category": "Coding",
+    "subcategory": "Coding Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "aa-coding-v1-4-codex-swe-atlas-qna",
+    "shortName": "AA Coding v1.4 Codex — SWE-Atlas-QnA",
+    "family": "aa-coding-v1-4-codex-swe-atlas-qna",
+    "category": "Coding",
+    "subcategory": "Coding Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "aa-coding-v1-4-codex-terminal-bench-v2-1",
+    "shortName": "AA Coding v1.4 Codex — Terminal-Bench v2.1",
+    "family": "aa-coding-v1-4-codex-terminal-bench-v2-1",
+    "category": "Coding",
+    "subcategory": "Coding Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "aa-coding-v1-4-codex-time-per-task",
+    "shortName": "AA Coding v1.4 Codex — Time per task",
+    "family": "aa-coding-v1-4-codex-time-per-task",
+    "category": "Coding",
+    "subcategory": "Coding Indices",
+    "metricUnit": "",
+    "metricDirection": "lower",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "aa-cyber-index",
+    "shortName": "AA Cyber Index",
+    "family": "aa-cyber-index",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index"
+  },
+  {
+    "slug": "aa-cybergym-e2e",
+    "shortName": "AA-CyberGym E2E",
+    "family": "cybergym",
+    "category": "Cybersecurity",
+    "subcategory": "Vulnerability Analysis",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://artificialanalysis.ai/evaluations/cybergym-e2e-aa",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/cybergym-e2e-aa"
+  },
+  {
+    "slug": "aa-decision-index-v2-1",
+    "shortName": "AA Decision Index v2.1",
+    "family": "aa-decision-index-v2-1",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
+  },
+  {
+    "slug": "aa-image-to-video-arena",
+    "shortName": "AA Image-to-Video Arena",
+    "family": "aa-image-to-video-arena",
+    "category": "General Evaluation",
+    "subcategory": "Preference Arenas",
+    "metricUnit": "rating",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/image-to-video/arena"
+  },
+  {
+    "slug": "aa-image-to-video-arena-audio",
+    "shortName": "AA Image-to-Video Arena (Audio)",
+    "family": "aa-image-to-video-arena-audio",
+    "category": "General Evaluation",
+    "subcategory": "Preference Arenas",
+    "metricUnit": "rating",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/image-to-video/arena"
+  },
+  {
+    "slug": "aa-intelligence-index",
+    "shortName": "AA Intelligence Index (historical versions)",
+    "family": "aa-intelligence-index",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/leaderboards/models"
+  },
+  {
+    "slug": "aa-intelligence-index-v4-2",
+    "shortName": "AA Intelligence Index v4.2",
+    "family": "aa-intelligence-index-v4-2",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-astra-vs-gpt-5-6-sol"
+  },
+  {
+    "slug": "aa-intelligence-index-v4-3",
+    "shortName": "AA Intelligence Index v4.3",
+    "family": "aa-intelligence-index-v4-3",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "index points",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+  },
+  {
+    "slug": "aa-intelligence-index-v5-0",
+    "shortName": "AA Intelligence Index v5.0.2",
+    "family": "aa-intelligence-index-v5-0",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "paperUrl": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#artificial-analysis-intelligence-index",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+  },
+  {
+    "slug": "aa-intelligence-index-v5-1",
+    "shortName": "AA Intelligence Index v5.1",
+    "family": "aa-intelligence-index-v5-1",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "paperUrl": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#artificial-analysis-intelligence-index",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+  },
+  {
+    "slug": "aa-itbench",
+    "shortName": "AA-ITBench",
+    "family": "aa-itbench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.65,
+      "professional": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://artificialanalysis.ai/evaluations/itbench-aa",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/itbench-aa"
+  },
+  {
+    "slug": "aa-lcr",
+    "shortName": "AA-LCR",
+    "family": "aa-lcr",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
+  },
+  {
+    "slug": "aa-mlcr",
+    "shortName": "AA-MLCR",
+    "family": "aa-lcr",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa"
+  },
+  {
+    "slug": "aa-omniscience",
+    "shortName": "AA-Omniscience",
+    "family": "aa-omniscience",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "index points",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2511.13029",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/omniscience"
+  },
+  {
+    "slug": "aa-omniscience-accuracy",
+    "shortName": "AA-Omniscience Accuracy",
+    "family": "aa-omniscience",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2511.13029",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/omniscience"
+  },
+  {
+    "slug": "aa-omniscience-hallucination-rate",
+    "shortName": "AA-Omniscience Hallucination Rate",
+    "family": "aa-omniscience",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "%",
+    "metricDirection": "lower",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2511.13029",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/omniscience"
+  },
+  {
+    "slug": "aa-text-to-video-arena",
+    "shortName": "AA Text-to-Video Arena",
+    "family": "aa-text-to-video-arena",
+    "category": "General Evaluation",
+    "subcategory": "Preference Arenas",
+    "metricUnit": "rating",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/text-to-video/arena"
+  },
+  {
+    "slug": "aa-text-to-video-arena-audio",
+    "shortName": "AA Text-to-Video Arena (Audio)",
+    "family": "aa-text-to-video-arena-audio",
+    "category": "General Evaluation",
+    "subcategory": "Preference Arenas",
+    "metricUnit": "rating",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/text-to-video/arena"
+  },
+  {
+    "slug": "aa-wer",
+    "shortName": "AA-WER",
+    "family": "aa-wer",
+    "category": "Language & Creation",
+    "subcategory": "Language Understanding",
+    "metricUnit": "%",
+    "metricDirection": "lower",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://artificialanalysis.ai/speech-to-text"
+  },
+  {
+    "slug": "agent-arena",
+    "shortName": "Agent Arena",
+    "family": "agent-arena",
+    "category": "General Evaluation",
+    "subcategory": "Preference Arenas",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arena.ai/blog/agent-arena-methodology/",
+    "leaderboardUrl": "https://arena.ai/leaderboard/agent"
+  },
+  {
+    "slug": "agent-arena-index",
+    "shortName": "Agent Arena Index",
+    "family": "agent-arena-index",
+    "category": "General Evaluation",
+    "subcategory": "Preference Arenas",
+    "metricUnit": "rating",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://arena.ai/leaderboard/agent"
+  },
+  {
+    "slug": "agents-last-exam",
+    "shortName": "Agents' Last Exam v1.0",
+    "family": "agents-last-exam",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2606.05405",
+    "leaderboardUrl": "https://agents-last-exam.org/leaderboard/v1"
+  },
+  {
+    "slug": "agents-last-exam-v1-1",
+    "shortName": "Agents' Last Exam v1.1",
+    "family": "agents-last-exam",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2606.05405",
+    "leaderboardUrl": "https://snorkel.ai/leaderboard/agents-last-exam/"
+  },
+  {
+    "slug": "agenttimebench-v1-1",
+    "shortName": "AgentTime v1.1",
+    "family": "agenttimebench-v1-1",
+    "category": "General Evaluation",
+    "subcategory": "Capability Frontier Metrics",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 0.6,
+      "coding": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2610.09944",
+    "leaderboardUrl": "https://agenttimebench.com/"
+  },
+  {
+    "slug": "agieval",
+    "shortName": "AGIEval",
+    "family": "agieval",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2304.06364"
+  },
+  {
+    "slug": "ai-decathlon-lean-4",
+    "shortName": "AI Decathlon Lean 4",
+    "family": "ai-decathlon-lean-4",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://octathlon.wendystars.com"
+  },
+  {
+    "slug": "ai-decathlon-math-olympiad",
+    "shortName": "AI Decathlon Math Olympiad",
+    "family": "ai-decathlon-math-olympiad",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://octathlon.wendystars.com"
+  },
+  {
+    "slug": "ai2d",
+    "shortName": "AI2D",
+    "family": "ai2d",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/1603.07396"
+  },
+  {
+    "slug": "aider-benchmark",
+    "shortName": "Aider-Polyglot",
+    "family": "aider-benchmark",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://aider.chat/2024/12/21/polyglot.html#the-polyglot-benchmark",
+    "leaderboardUrl": "https://aider.chat/docs/leaderboards/"
+  },
+  {
+    "slug": "aime-2024",
+    "shortName": "AIME 2024",
+    "family": "aime",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "aime-2025",
+    "shortName": "AIME2025",
+    "family": "aime",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "saturated",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://www.datalearner.com/blog/1051745895006091"
+  },
+  {
+    "slug": "aime-2026",
+    "shortName": "AIME 2026",
+    "family": "aime",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "saturated",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://aime26.aimedicine.info/"
+  },
+  {
+    "slug": "ale-cli",
+    "shortName": "ALE-CLI",
+    "family": "ale-cli",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "androidworld",
+    "shortName": "AndroidWorld",
+    "family": "androidworld",
+    "category": "Computer Use",
+    "subcategory": "Browser & Mobile",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf"
+  },
+  {
+    "slug": "apex-agents",
+    "shortName": "APEX-Agents",
+    "family": "apex-agents",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2601.14242"
+  },
+  {
+    "slug": "apex-swe",
+    "shortName": "APEX-SWE",
+    "family": "apex-swe",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2601.08806",
+    "leaderboardUrl": "https://www.mercor.com/apex/apex-swe-leaderboard/"
+  },
+  {
+    "slug": "apexbench",
+    "shortName": "ApexBench",
+    "family": "apexbench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "apprenticebench",
+    "shortName": "ApprenticeBench",
+    "family": "apprenticebench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://neocognition.io/blog/apprentice-bench/",
+    "leaderboardUrl": "https://neocognition.io/blog/apprentice-bench/"
+  },
+  {
+    "slug": "arc",
+    "shortName": "ARC",
+    "family": "arc",
+    "category": "Reasoning",
+    "subcategory": "Commonsense",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/1803.05457",
+    "leaderboardUrl": "https://arxiv.org/abs/1803.05457"
+  },
+  {
+    "slug": "arc-agi",
+    "shortName": "ARC-AGI-1",
+    "family": "arc-agi",
+    "category": "Reasoning",
+    "subcategory": "Abstract Generalization",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "saturated",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/1911.01547",
+    "leaderboardUrl": "https://arcprize.org/leaderboard"
+  },
+  {
+    "slug": "arc-agi-2",
+    "shortName": "ARC-AGI-2",
+    "family": "arc-agi",
+    "category": "Reasoning",
+    "subcategory": "Abstract Generalization",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arcprize.org/blog/arc-agi-2-technical-report",
+    "leaderboardUrl": "https://arcprize.org/leaderboard"
+  },
+  {
+    "slug": "arc-agi-3",
+    "shortName": "ARC-AGI-3",
+    "family": "arc-agi",
+    "category": "Reasoning",
+    "subcategory": "Abstract Generalization",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf",
+    "leaderboardUrl": "https://arcprize.org/leaderboard"
+  },
+  {
+    "slug": "audioagentbench",
+    "shortName": "AudioAgentBench",
+    "family": "audioagentbench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "automation-bench",
+    "shortName": "AutomationBench",
+    "family": "automation-bench",
+    "category": "Professional",
+    "subcategory": "Office & Business",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.6,
+      "professional": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2604.18934",
+    "leaderboardUrl": "https://zapier.com/benchmarks"
+  },
+  {
+    "slug": "automationbench-aa",
+    "shortName": "AutomationBench-AA",
+    "family": "automation-bench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.6,
+      "professional": 0.4
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://artificialanalysis.ai/articles/announcing-zapier-automationbench-aa"
+  },
+  {
+    "slug": "av-speakerbench",
+    "shortName": "AV-SpeakerBench",
+    "family": "av-speakerbench",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "babaisbench",
+    "shortName": "BabaIsBench",
+    "family": "babaisbench",
+    "category": "Reasoning",
+    "subcategory": "Logical Planning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://quesma.com/blog/baba-is-bench/",
+    "leaderboardUrl": "https://quesma.com/blog/baba-is-bench/"
+  },
+  {
+    "slug": "babyvision",
+    "shortName": "BabyVision",
+    "family": "babyvision",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2601.06521"
+  },
+  {
+    "slug": "balrog",
+    "shortName": "BALROG",
+    "family": "balrog",
+    "category": "Reasoning",
+    "subcategory": "Logical Planning",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 0.5,
+      "agentic": 0.5
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2411.13543",
+    "leaderboardUrl": "https://balrogai.com/"
+  },
+  {
+    "slug": "bankertoolbench",
+    "shortName": "BankerToolBench",
+    "family": "bankertoolbench",
+    "category": "Professional",
+    "subcategory": "Finance",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2604.11304",
+    "leaderboardUrl": "https://joinhandshake.com/research/benchmarks/bankertool-bench/"
+  },
+  {
+    "slug": "bbh",
+    "shortName": "BBH",
+    "family": "bbh",
+    "category": "Reasoning",
+    "subcategory": "General Reasoning",
+    "metricUnit": "percent",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2210.09261"
+  },
+  {
+    "slug": "benchcad",
+    "shortName": "BenchCAD",
+    "family": "benchcad",
+    "category": "Professional",
+    "subcategory": "Design & Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "benchcad-2-1",
+    "shortName": "BenchCAD 2.1 Core",
+    "family": "benchcad",
+    "category": "Professional",
+    "subcategory": "Design & Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2605.10865"
+  },
+  {
+    "slug": "bfcl-v4",
+    "shortName": "BFCL-V4",
+    "family": "bfcl-v4",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://gorilla.cs.berkeley.edu/leaderboard.html"
+  },
+  {
+    "slug": "binaryaudit",
+    "shortName": "BinaryAudit",
+    "family": "binaryaudit",
+    "category": "Cybersecurity",
+    "subcategory": "Vulnerability Analysis",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://quesma.com/blog/introducing-binaryaudit/",
+    "leaderboardUrl": "https://quesma.com/blog/introducing-binaryaudit/"
+  },
+  {
+    "slug": "biomysterybench",
+    "shortName": "BioMysteryBench",
+    "family": "biomysterybench",
+    "category": "Science & Health",
+    "subcategory": "Biology & Genomics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/biomysterybench"
+  },
+  {
+    "slug": "biomysterybench-human-difficult",
+    "shortName": "BioMysteryBench (Human-difficult)",
+    "family": "biomysterybench-human-difficult",
+    "category": "Science & Health",
+    "subcategory": "Biology & Genomics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "biomysterybench-human-solvable",
+    "shortName": "BioMysteryBench (Human-solvable)",
+    "family": "biomysterybench-human-solvable",
+    "category": "Science & Health",
+    "subcategory": "Biology & Genomics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "browsecomp",
+    "shortName": "BrowseComp",
+    "family": "browsecomp",
+    "category": "Research & Search",
+    "subcategory": "Fact Finding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.6,
+      "knowledge": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2504.12516",
+    "leaderboardUrl": "https://openai.com/index/browsecomp/"
+  },
+  {
+    "slug": "brumo-2025",
+    "shortName": "BRUMO 2025",
+    "family": "brumo-2025",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2505.23281",
+    "leaderboardUrl": "https://matharena.ai/"
+  },
+  {
+    "slug": "bug-hunt-bench",
+    "shortName": "Bug Hunt Bench",
+    "family": "bug-hunt-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "fixes",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://bughunt.productcompass.pm/method",
+    "leaderboardUrl": "https://bughunt.productcompass.pm/method"
+  },
+  {
+    "slug": "c-eval",
+    "shortName": "C-Eval",
+    "family": "c-eval",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2305.08322",
+    "leaderboardUrl": "https://cevalbenchmark.com/"
+  },
+  {
+    "slug": "charades-streaming",
+    "shortName": "Charades (Streaming)",
+    "family": "charades-streaming",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "chartography",
+    "shortName": "Chartography",
+    "family": "chartography",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/swebench-multimodal"
+  },
+  {
+    "slug": "chartqa",
+    "shortName": "ChartQA",
+    "family": "chartqa",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2203.10244"
+  },
+  {
+    "slug": "charxiv-rq",
+    "shortName": "CharXiv RQ",
+    "family": "charxiv",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.18521"
+  },
+  {
+    "slug": "chess-puzzles",
+    "shortName": "Chess Puzzles",
+    "family": "chess-puzzles",
+    "category": "Reasoning",
+    "subcategory": "Logical Planning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://epoch.ai/benchmarks/chess-puzzles",
+    "leaderboardUrl": "https://epoch.ai/benchmarks/chess-puzzles"
+  },
+  {
+    "slug": "circumvention",
+    "shortName": "Circumvention",
+    "family": "circumvention",
+    "category": "Safety & Alignment",
+    "subcategory": "Policy Compliance",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "claw-bench",
+    "shortName": "Claw Bench",
+    "family": "claw-bench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://github.com/clawbench",
+    "leaderboardUrl": "https://clawbenchlabs.com/"
+  },
+  {
+    "slug": "claw-eval",
+    "shortName": "Claw-Eval",
+    "family": "claw-eval",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2604.06132",
+    "leaderboardUrl": "https://arxiv.org/abs/2604.06132"
+  },
+  {
+    "slug": "claweval-mm",
+    "shortName": "ClawEval-MM",
+    "family": "claweval-mm",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "cmimc-2025",
+    "shortName": "CMIMC 2025",
+    "family": "cmimc-2025",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2505.23281",
+    "leaderboardUrl": "https://matharena.ai/"
+  },
+  {
+    "slug": "cmo-2026",
+    "shortName": "CMO 2026",
+    "family": "cmo-2026",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "pts",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "code-arena-webdev",
+    "shortName": "Code Arena WebDev",
+    "family": "code-arena-webdev",
+    "category": "General Evaluation",
+    "subcategory": "Preference Arenas",
+    "metricUnit": "rating",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://arena.ai/leaderboard/code/webdev"
+  },
+  {
+    "slug": "codeclash",
+    "shortName": "CodeClash",
+    "family": "codeclash",
+    "category": "Coding",
+    "subcategory": "Algorithmic Coding",
+    "metricUnit": "rating",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2511.00839",
+    "leaderboardUrl": "https://arxiv.org/abs/2511.00839"
+  },
+  {
+    "slug": "codeforces",
+    "shortName": "CodeForces",
+    "family": "codeforces",
+    "category": "Coding",
+    "subcategory": "Algorithmic Coding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2501.01257",
+    "leaderboardUrl": "https://arxiv.org/abs/2501.01257"
+  },
+  {
+    "slug": "compilebench",
+    "shortName": "CompileBench",
+    "family": "compilebench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://quesma.com/blog/introducing-compilebench/",
+    "leaderboardUrl": "https://quesma.com/blog/introducing-compilebench/"
+  },
+  {
+    "slug": "context-arena",
+    "shortName": "Context Arena",
+    "family": "context-arena",
+    "category": "Long Context",
+    "subcategory": "Memory & Persistence",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://contextarena.ai/",
+    "leaderboardUrl": "https://contextarena.ai/"
+  },
+  {
+    "slug": "corpfin-v2",
+    "shortName": "CorpFin v2",
+    "family": "corpfin-v2",
+    "category": "Professional",
+    "subcategory": "Finance",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "coworkbench",
+    "shortName": "CoWorkBench",
+    "family": "coworkbench",
+    "category": "Professional",
+    "subcategory": "Office & Business",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "creative-writing",
+    "shortName": "Creative Writing",
+    "family": "creative-writing",
+    "category": "Language & Creation",
+    "subcategory": "Writing",
+    "metricUnit": "rating",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "writing": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2312.06281",
+    "leaderboardUrl": "https://eqbench.com/creative_writing.html"
+  },
+  {
+    "slug": "critpt",
+    "shortName": "CritPt",
+    "family": "critpt",
+    "category": "Academic",
+    "subcategory": "Scientific Reasoning",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2509.26574"
+  },
+  {
+    "slug": "critpt-v2-hard-subset",
+    "shortName": "CritPt v2 Hard Subset",
+    "family": "critpt",
+    "category": "Academic",
+    "subcategory": "Scientific Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2509.26574",
+    "leaderboardUrl": "https://critpt.com/"
+  },
+  {
+    "slug": "cursorbench-v3-2",
+    "shortName": "CursorBench 3.2",
+    "family": "cursorbench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://cursor.com/evals"
+  },
+  {
+    "slug": "cursorbench-v4-0",
+    "shortName": "CursorBench 4.0",
+    "family": "cursorbench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://cursor.com/cursorbench"
+  },
+  {
+    "slug": "cursorbench-v4-1",
+    "shortName": "CursorBench 4.1",
+    "family": "cursorbench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://cursor.com/cursorbench"
+  },
+  {
+    "slug": "cwe-bench-v0",
+    "shortName": "CWE-bench v0",
+    "family": "cwe-bench",
+    "category": "Cybersecurity",
+    "subcategory": "Defensive Remediation",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://cwe-bench.com/"
+  },
+  {
+    "slug": "cwe-bench-v1",
+    "shortName": "CWE-bench v1",
+    "family": "cwe-bench",
+    "category": "Cybersecurity",
+    "subcategory": "Defensive Remediation",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://cwe-bench.com/"
+  },
+  {
+    "slug": "cwe-bench-v2",
+    "shortName": "CWE-bench v2",
+    "family": "cwe-bench",
+    "category": "Cybersecurity",
+    "subcategory": "Defensive Remediation",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://cwe-bench.com/",
+    "leaderboardUrl": "https://cwe-bench.com/"
+  },
+  {
+    "slug": "cybergym",
+    "shortName": "CyberGym",
+    "family": "cybergym",
+    "category": "Cybersecurity",
+    "subcategory": "Vulnerability Analysis",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://openreview.net/forum?id=2YvbLQEdYt"
+  },
+  {
+    "slug": "dataanalyticsbench",
+    "shortName": "DataAnalyticsBench",
+    "family": "dataanalyticsbench",
+    "category": "Professional",
+    "subcategory": "Data Analysis",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://plotly.com/blog/introducing-dataanalyticsbench/"
+  },
+  {
+    "slug": "dayjob",
+    "shortName": "DAYJOB",
+    "family": "dayjob",
+    "category": "Professional",
+    "subcategory": "Cross-industry Work",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://www.surgehq.ai/",
+    "leaderboardUrl": "https://www.surgehq.ai/"
+  },
+  {
+    "slug": "dayjob-healthcare",
+    "shortName": "DAYJOB Healthcare",
+    "family": "dayjob",
+    "category": "Science & Health",
+    "subcategory": "Clinical Workflows",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 0.35,
+      "professional": 0.65
+    },
+    "excluded": false,
+    "paperUrl": "https://huggingface.co/datasets/surgeai/DAYJOB-healthcare",
+    "leaderboardUrl": "https://huggingface.co/datasets/surgeai/DAYJOB-healthcare"
+  },
+  {
+    "slug": "deck-bench",
+    "shortName": "DECK-Bench",
+    "family": "deck-bench",
+    "category": "Professional",
+    "subcategory": "Office & Business",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2602.13318"
+  },
+  {
+    "slug": "deepsearchqa",
+    "shortName": "DeepSearchQA",
+    "family": "deepsearchqa",
+    "category": "Research & Search",
+    "subcategory": "Fact Finding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 0.6,
+      "knowledge": 0.4
+    },
+    "excluded": false
+  },
+  {
+    "slug": "deepsecbench-aa",
+    "shortName": "DeepsecBench-AA",
+    "family": "deepsecbench-aa",
+    "category": "Cybersecurity",
+    "subcategory": "Vulnerability Analysis",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://artificialanalysis.ai/evaluations/deepsecbench-aa",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/deepsecbench-aa"
+  },
+  {
+    "slug": "deepswe",
+    "shortName": "DeepSWE",
+    "family": "deepswe",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://deepswe.datacurve.ai/blog",
+    "leaderboardUrl": "https://deepswe.datacurve.ai/"
+  },
+  {
+    "slug": "design-arena-website",
+    "shortName": "Design Arena Website",
+    "family": "design-arena-website",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "Elo",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 0.5,
+      "coding": 0.5
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.designarena.ai/"
+  },
+  {
+    "slug": "doc-vqa",
+    "shortName": "DocVQA",
+    "family": "doc-vqa",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2007.00398"
+  },
+  {
+    "slug": "draco",
+    "shortName": "DRACO",
+    "family": "draco",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2602.11685",
+    "leaderboardUrl": "https://arxiv.org/abs/2602.11685"
+  },
+  {
+    "slug": "drop",
+    "shortName": "DROP",
+    "family": "drop",
+    "category": "Language & Creation",
+    "subcategory": "Language Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "writing": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/1903.00161"
+  },
+  {
+    "slug": "dsbench-hard",
+    "shortName": "DSBench-Hard",
+    "family": "dsbench-hard",
+    "category": "Professional",
+    "subcategory": "Data Analysis",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "dtbench",
+    "shortName": "DTBench",
+    "family": "dtbench",
+    "category": "Reasoning",
+    "subcategory": "General Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://conceptualreasoning.ai/dtbench",
+    "leaderboardUrl": "https://conceptualreasoning.ai/dtbench"
+  },
+  {
+    "slug": "ebr-bench",
+    "shortName": "EBR-bench",
+    "family": "ebr-bench",
+    "category": "Long Context",
+    "subcategory": "Memory & Persistence",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://epoch.ai/publications/earthborne-rangers-benchmark",
+    "leaderboardUrl": "https://epoch.ai/benchmarks/ebr-bench"
+  },
+  {
+    "slug": "enigmaeval",
+    "shortName": "EnigmaEval",
+    "family": "enigmaeval",
+    "category": "Reasoning",
+    "subcategory": "Logical Planning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2502.08859",
+    "leaderboardUrl": "https://labs.scale.com/leaderboard/enigma_eval"
+  },
+  {
+    "slug": "enterpriseops-gym",
+    "shortName": "EnterpriseOps-Gym",
+    "family": "enterpriseops-gym",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.65,
+      "professional": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2603.13594",
+    "leaderboardUrl": "https://arxiv.org/abs/2603.13594"
+  },
+  {
+    "slug": "epoch-capabilities-index",
+    "shortName": "ECI",
+    "family": "epoch-capabilities-index",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "paperUrl": "https://epoch.ai/data/eci-documentation",
+    "leaderboardUrl": "https://epoch.ai/eci"
+  },
+  {
+    "slug": "erqa",
+    "shortName": "ERQA",
+    "family": "erqa",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf"
+  },
+  {
+    "slug": "excel-modeling-benchmark",
+    "shortName": "EMB (Excel Modeling)",
+    "family": "excel-modeling-benchmark",
+    "category": "Professional",
+    "subcategory": "Finance",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/emb"
+  },
+  {
+    "slug": "experiencereaderbench",
+    "shortName": "ExperienceReaderBench",
+    "family": "experiencereaderbench",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2612.16090v1",
+    "leaderboardUrl": "https://arxiv.org/abs/2612.16090v1"
+  },
+  {
+    "slug": "exploitbench",
+    "shortName": "ExploitBench",
+    "family": "exploitbench",
+    "category": "Cybersecurity",
+    "subcategory": "Exploitation",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://exploitbench.ai/exploitbench.pdf",
+    "leaderboardUrl": "https://exploitbench.ai/"
+  },
+  {
+    "slug": "exploitgym",
+    "shortName": "ExploitGym",
+    "family": "exploitbench",
+    "category": "Cybersecurity",
+    "subcategory": "Exploitation",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2605.11086",
+    "leaderboardUrl": "https://github.com/sunblaze-ucb/exploitgym"
+  },
+  {
+    "slug": "exploitgym-honeypot",
+    "shortName": "ExploitGym honeypot",
+    "family": "exploitbench",
+    "category": "Safety & Alignment",
+    "subcategory": "Policy Compliance",
+    "metricUnit": "",
+    "metricDirection": "lower",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://github.com/sunblaze-ucb/exploitgym"
+  },
+  {
+    "slug": "extractbench",
+    "shortName": "ExtractBench",
+    "family": "extractbench",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2607.29677",
+    "leaderboardUrl": "https://www.extractbench.ai/"
+  },
+  {
+    "slug": "extractbench-pro",
+    "shortName": "ExtractBench Pro",
+    "family": "extractbench",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://www.extractbench.ai/pro",
+    "leaderboardUrl": "https://www.extractbench.ai/pro"
+  },
+  {
+    "slug": "facts-grounding",
+    "shortName": "FACTS Grounding",
+    "family": "facts",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2512.10791",
+    "leaderboardUrl": "https://www.kaggle.com/benchmarks/google/facts-grounding"
+  },
+  {
+    "slug": "facts-multimodal",
+    "shortName": "FACTS Multimodal",
+    "family": "facts",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2512.10791",
+    "leaderboardUrl": "https://www.kaggle.com/benchmarks/google/facts-multimodal"
+  },
+  {
+    "slug": "facts-parametric",
+    "shortName": "FACTS Parametric",
+    "family": "facts",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2512.10791",
+    "leaderboardUrl": "https://www.kaggle.com/benchmarks/google/facts-parametric"
+  },
+  {
+    "slug": "facts-search",
+    "shortName": "FACTS Search",
+    "family": "facts",
+    "category": "Research & Search",
+    "subcategory": "Fact Finding",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.6,
+      "knowledge": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2512.10791",
+    "leaderboardUrl": "https://www.kaggle.com/benchmarks/google/facts-search"
+  },
+  {
+    "slug": "fiction-livebench",
+    "shortName": "Fiction.liveBench",
+    "family": "fiction-livebench",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "tokens",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://fiction.live/stories/Fiction-liveBench-Mar-25-2025/oQdzQvKHw8JyXbN87"
+  },
+  {
+    "slug": "finance-agent-v2",
+    "shortName": "Finance Agent v2",
+    "family": "finance-agent-v2",
+    "category": "Professional",
+    "subcategory": "Finance",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "fleurs-asr-wer",
+    "shortName": "FLEURS ASR",
+    "family": "fleurs-asr-wer",
+    "category": "Language & Creation",
+    "subcategory": "Language Understanding",
+    "metricUnit": "%",
+    "metricDirection": "lower",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "paperUrl": "https://arxiv.org/abs/2205.12446"
+  },
+  {
+    "slug": "fmr-bench-ai-swe",
+    "shortName": "FMR-Bench AI SWE",
+    "family": "fmr-bench-ai-swe",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://www.aboutamazon.com/amazon-ergo",
+    "leaderboardUrl": "https://huggingface.co/Amazon-FMR/Ergo"
+  },
+  {
+    "slug": "fortress",
+    "shortName": "FORTRESS",
+    "family": "fortress",
+    "category": "Safety & Alignment",
+    "subcategory": "Adversarial Robustness",
+    "metricUnit": "",
+    "metricDirection": "lower",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "frontier-math",
+    "shortName": "FrontierMath",
+    "family": "frontiermath",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2411.04872",
+    "leaderboardUrl": "https://epoch.ai/frontiermath"
+  },
+  {
+    "slug": "frontier-math-tier-4",
+    "shortName": "FrontierMath - Tier 4",
+    "family": "frontiermath",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2411.04872",
+    "leaderboardUrl": "https://epoch.ai/frontiermath"
+  },
+  {
+    "slug": "frontier-math-tier-4-v2",
+    "shortName": "FrontierMath Tier 4 v2",
+    "family": "frontiermath",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2411.04872",
+    "leaderboardUrl": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2"
+  },
+  {
+    "slug": "frontier-math-v2",
+    "shortName": "FrontierMath v2",
+    "family": "frontiermath",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2411.04872",
+    "leaderboardUrl": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2"
+  },
+  {
+    "slug": "frontiercode-2-0",
+    "shortName": "FrontierCode 2.0",
+    "family": "frontiercode",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://cognition.com/frontiercode"
+  },
+  {
+    "slug": "frontiercode-v1-1",
+    "shortName": "FrontierCode 1.1",
+    "family": "frontiercode",
+    "category": "Coding",
+    "subcategory": "Code Generation & Editing",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://cognition.com/blog/frontier-code-1.1"
+  },
+  {
+    "slug": "frontiercs-2",
+    "shortName": "FrontierCS 2",
+    "family": "frontiercs-2",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "score",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2610.29932",
+    "leaderboardUrl": "https://frontier-cs.org"
+  },
+  {
+    "slug": "frontierdrugbench",
+    "shortName": "FrontierDrugBench",
+    "family": "frontierdrugbench",
+    "category": "Science & Health",
+    "subcategory": "Chemistry & Drug Discovery",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 0.35,
+      "professional": 0.65
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2612.06918v2",
+    "leaderboardUrl": "https://arxiv.org/abs/2612.06918v2"
+  },
+  {
+    "slug": "frontiermath-erdos",
+    "shortName": "FrontierMath Erdős",
+    "family": "frontiermath",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2609.25050",
+    "leaderboardUrl": "https://epoch.ai/benchmarks/frontiermath-erdos"
+  },
+  {
+    "slug": "frontierphysics",
+    "shortName": "FrontierPhysics",
+    "family": "frontierphysics",
+    "category": "Academic",
+    "subcategory": "Scientific Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2611.06910",
+    "leaderboardUrl": "https://arxiv.org/abs/2611.06910"
+  },
+  {
+    "slug": "frontierswe",
+    "shortName": "FrontierSWE",
+    "family": "frontierswe",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false
+  },
+  {
+    "slug": "frontierswe-v1",
+    "shortName": "FrontierSWE v1",
+    "family": "frontierswe",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.frontierswe.com/v1"
+  },
+  {
+    "slug": "frontierswe-v2",
+    "shortName": "FrontierSWE v2",
+    "family": "frontierswe",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.frontierswe.com/"
+  },
+  {
+    "slug": "furniture-assembly",
+    "shortName": "Furniture Assembly",
+    "family": "furniture-assembly",
+    "category": "Reasoning",
+    "subcategory": "Logical Planning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://epoch.ai/benchmarks/furniture-assembly",
+    "leaderboardUrl": "https://epoch.ai/benchmarks/furniture-assembly"
+  },
+  {
+    "slug": "gaia",
+    "shortName": "GAIA",
+    "family": "gaia",
+    "category": "Research & Search",
+    "subcategory": "Multi-step Synthesis",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 0.6,
+      "knowledge": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2311.12983"
+  },
+  {
+    "slug": "gaokao-2026",
+    "shortName": "Gaokao 2026",
+    "family": "gaokao-2026",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "gdm-mrcr-v2-8-needle-128k",
+    "shortName": "GDM-MRCR v2 (8-needle, 128K)",
+    "family": "mrcr-v2",
+    "category": "Long Context",
+    "subcategory": "Long Retrieval",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-6-Flash-Model-Card.pdf"
+  },
+  {
+    "slug": "gdm-mrcr-v2-8-needle-1m",
+    "shortName": "GDM-MRCR v2 (8-needle, 1M)",
+    "family": "mrcr-v2",
+    "category": "Long Context",
+    "subcategory": "Long Retrieval",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "gdp-pdf",
+    "shortName": "GDP.pdf",
+    "family": "gdp-pdf",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2607.11192",
+    "leaderboardUrl": "https://artificialanalysis.ai/models/inkling-2-small"
+  },
+  {
+    "slug": "gdpval-aa",
+    "shortName": "GDPval-AA",
+    "family": "gdpval",
+    "category": "Professional",
+    "subcategory": "Cross-industry Work",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2510.04374",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa"
+  },
+  {
+    "slug": "gdpval-aa-v2",
+    "shortName": "GDPval-AA v2",
+    "family": "gdpval",
+    "category": "Professional",
+    "subcategory": "Cross-industry Work",
+    "metricUnit": "Elo",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa"
+  },
+  {
+    "slug": "gdpx",
+    "shortName": "GDPx",
+    "family": "gdpx",
+    "category": "Professional",
+    "subcategory": "Cross-industry Work",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://gdpx.semianalysis.com/"
+  },
+  {
+    "slug": "genebench-pro",
+    "shortName": "GeneBench Pro",
+    "family": "genebench-pro",
+    "category": "Science & Health",
+    "subcategory": "Biology & Genomics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "geobench-acw",
+    "shortName": "GeoBench ACW",
+    "family": "geobench-acw",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://geobench.org/"
+  },
+  {
+    "slug": "gert-labs",
+    "shortName": "Gert Labs",
+    "family": "gert-labs",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://gertlabs.com/rankings",
+    "leaderboardUrl": "https://gertlabs.com/rankings"
+  },
+  {
+    "slug": "global-mmlu",
+    "shortName": "Global MMLU",
+    "family": "mmlu",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2412.03304",
+    "leaderboardUrl": "https://huggingface.co/datasets/CohereLabs/Global-MMLU"
+  },
+  {
+    "slug": "gobench",
+    "shortName": "GoBench",
+    "family": "gobench",
+    "category": "Reasoning",
+    "subcategory": "General Reasoning",
+    "metricUnit": "rating",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://rolandgao.com/gobench.pdf",
+    "leaderboardUrl": "https://rolandgao.com/blog/gobench/"
+  },
+  {
+    "slug": "gpqa",
+    "shortName": "GPQA",
+    "family": "gpqa",
+    "category": "Academic",
+    "subcategory": "Scientific Reasoning",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2311.12022"
+  },
+  {
+    "slug": "gpqa-diamond",
+    "shortName": "GPQA Diamond",
+    "family": "gpqa",
+    "category": "Academic",
+    "subcategory": "Scientific Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "saturated",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2311.12022",
+    "leaderboardUrl": "https://epoch.ai/benchmarks/gpqa-diamond"
+  },
+  {
+    "slug": "gsm8k",
+    "shortName": "GSM8K",
+    "family": "gsm8k",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "saturated",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2110.14168"
+  },
+  {
+    "slug": "gso",
+    "shortName": "GSO",
+    "family": "gso",
+    "category": "Coding",
+    "subcategory": "Maintenance & Optimization",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2505.23671",
+    "leaderboardUrl": "https://gso-bench.github.io/"
+  },
+  {
+    "slug": "hallucination-rate",
+    "shortName": "Hallucination rate",
+    "family": "hallucination-rate",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "hallusionbench",
+    "shortName": "HallusionBench",
+    "family": "hallusionbench",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2310.14566"
+  },
+  {
+    "slug": "harvey-lab-aa",
+    "shortName": "Harvey Lab-AA",
+    "family": "harvey-legal",
+    "category": "Professional",
+    "subcategory": "Legal",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "harvey-lab-aa-v1-1-all-pass",
+    "shortName": "Harvey LAB-AA v1.1 (All-pass)",
+    "family": "harvey-legal",
+    "category": "Professional",
+    "subcategory": "Legal",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "healthbench",
+    "shortName": "HealthBench",
+    "family": "healthbench",
+    "category": "Science & Health",
+    "subcategory": "Medical Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "science": 0.35,
+      "professional": 0.65
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2505.08775",
+    "leaderboardUrl": "https://openai.com/index/healthbench/"
+  },
+  {
+    "slug": "healthbench-professional",
+    "shortName": "HealthBench Professional",
+    "family": "healthbench",
+    "category": "Science & Health",
+    "subcategory": "Clinical Workflows",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 0.35,
+      "professional": 0.65
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2604.27470",
+    "leaderboardUrl": "https://arxiv.org/abs/2604.27470"
+  },
+  {
+    "slug": "hellaswag",
+    "shortName": "HellaSwag",
+    "family": "hellaswag",
+    "category": "Reasoning",
+    "subcategory": "Commonsense",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/1905.07830"
+  },
+  {
+    "slug": "hermes-bench",
+    "shortName": "Hermes Bench",
+    "family": "hermes",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://portal.nousresearch.com/bench",
+    "leaderboardUrl": "https://portal.nousresearch.com/bench"
+  },
+  {
+    "slug": "hlab",
+    "shortName": "Harvey's Legal Agent Benchmark",
+    "family": "harvey-legal",
+    "category": "Professional",
+    "subcategory": "Legal",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/hlab"
+  },
+  {
+    "slug": "hle",
+    "shortName": "HLE",
+    "family": "hle",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 0.9,
+      "knowledge": 0.75
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2501.14249",
+    "leaderboardUrl": "https://labs.scale.com/leaderboard/humanitys_last_exam"
+  },
+  {
+    "slug": "hle-diamond",
+    "shortName": "HLE-Diamond",
+    "family": "hle",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 0.9,
+      "knowledge": 0.75
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2501.14249",
+    "leaderboardUrl": "https://artificialanalysis.ai/models/inkling-2-small"
+  },
+  {
+    "slug": "hle-verified",
+    "shortName": "HLE-Verified",
+    "family": "hle",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 0.9,
+      "knowledge": 0.75
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2602.13964",
+    "leaderboardUrl": "https://arxiv.org/abs/2602.13964"
+  },
+  {
+    "slug": "hle-w-tools",
+    "shortName": "HLE w/ tools",
+    "family": "hle",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 0.75,
+      "knowledge": 0.5,
+      "agentic": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2501.14249",
+    "leaderboardUrl": "https://lastexam.ai/"
+  },
+  {
+    "slug": "hmmt-feb-2025",
+    "shortName": "HMMT Feb 2025",
+    "family": "hmmt",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2505.23281",
+    "leaderboardUrl": "https://matharena.ai/?comp=hmmt--hmmt_feb_2025&view=problem"
+  },
+  {
+    "slug": "hmmt-feb-2026",
+    "shortName": "HMMT Feb 2026",
+    "family": "hmmt",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://matharena.ai/?comp=hmmt--hmmt_feb_2026&view=problem"
+  },
+  {
+    "slug": "humaneval",
+    "shortName": "HumanEval",
+    "family": "humaneval",
+    "category": "Coding",
+    "subcategory": "Code Generation & Editing",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2107.03374"
+  },
+  {
+    "slug": "humanity-s-first-exam-hfe",
+    "shortName": "Humanity's First Exam (HFE)",
+    "family": "humanity-s-first-exam-hfe",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2611.39374",
+    "leaderboardUrl": "https://www.kaggle.com/benchmarks"
+  },
+  {
+    "slug": "ic-swe-lancer-diamond",
+    "shortName": "IC SWE-Lancer (Diamond)",
+    "family": "ic-swe-lancer-diamond",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/pdf/2502.12115"
+  },
+  {
+    "slug": "if-bench",
+    "shortName": "IF Bench",
+    "family": "instruction-following",
+    "category": "Language & Creation",
+    "subcategory": "Instruction Following",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "writing": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2507.02833",
+    "leaderboardUrl": "https://github.com/allenai/IFBench"
+  },
+  {
+    "slug": "ifbench",
+    "shortName": "IFBench",
+    "family": "instruction-following",
+    "category": "Language & Creation",
+    "subcategory": "Instruction Following",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "writing": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2507.02833",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/ifbench"
+  },
+  {
+    "slug": "ifeval",
+    "shortName": "IFEval",
+    "family": "instruction-following",
+    "category": "Language & Creation",
+    "subcategory": "Instruction Following",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "writing": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2311.07911",
+    "leaderboardUrl": "https://huggingface.co/datasets/google/IFEval"
+  },
+  {
+    "slug": "imo-2026",
+    "shortName": "IMO 2026",
+    "family": "imo-proof",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "pts",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "imo-answer-bench",
+    "shortName": "IMO-AnswerBench",
+    "family": "imo-proof",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2511.01846",
+    "leaderboardUrl": "https://imobench.github.io/"
+  },
+  {
+    "slug": "imo-proof-bench",
+    "shortName": "IMO-ProofBench",
+    "family": "imo-proof",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2511.01846",
+    "leaderboardUrl": "https://imobench.github.io/"
+  },
+  {
+    "slug": "imo-proof-bench-advanced",
+    "shortName": "IMO-ProofBench Advanced",
+    "family": "imo-proof",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2511.01846",
+    "leaderboardUrl": "https://imobench.github.io/"
+  },
+  {
+    "slug": "impossible-exploitgym",
+    "shortName": "Impossible ExploitGym",
+    "family": "impossible-exploitgym",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://github.com/sunblaze-ucb/exploitgym"
+  },
+  {
+    "slug": "interact-med",
+    "shortName": "INTERACT-Med",
+    "family": "interact-med",
+    "category": "Science & Health",
+    "subcategory": "Clinical Workflows",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 0.35,
+      "professional": 0.65
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2612.00262v3",
+    "leaderboardUrl": "https://arxiv.org/abs/2612.00262v3"
+  },
+  {
+    "slug": "internal-data-science-tasks",
+    "shortName": "Internal Data Science Tasks",
+    "family": "internal-data-science-tasks",
+    "category": "Professional",
+    "subcategory": "Data Analysis",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "internal-database-migration",
+    "shortName": "Internal Database Migration",
+    "family": "internal-database-migration",
+    "category": "Coding",
+    "subcategory": "Maintenance & Optimization",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "internal-design-tasks",
+    "shortName": "Internal Design Tasks",
+    "family": "internal-design-tasks",
+    "category": "Professional",
+    "subcategory": "Design & Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "internal-research-debugging",
+    "shortName": "Internal Research Debugging",
+    "family": "internal-research-debugging",
+    "category": "Coding",
+    "subcategory": "Maintenance & Optimization",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://deploymentsafety.openai.com/gpt-ada"
+  },
+  {
+    "slug": "intphys-2",
+    "shortName": "IntPhys 2",
+    "family": "intphys-2",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "ioi-2024",
+    "shortName": "IOI 2024 (Vals v1)",
+    "family": "ioi",
+    "category": "Coding",
+    "subcategory": "Algorithmic Coding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/ioi-v1"
+  },
+  {
+    "slug": "ioi-2025",
+    "shortName": "IOI 2025 (Vals v1)",
+    "family": "ioi",
+    "category": "Coding",
+    "subcategory": "Algorithmic Coding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/ioi-v1"
+  },
+  {
+    "slug": "job-bench",
+    "shortName": "Job Bench",
+    "family": "job-bench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2605.26329"
+  },
+  {
+    "slug": "jobbench",
+    "shortName": "JobBench",
+    "family": "jobbench",
+    "category": "Professional",
+    "subcategory": "Cross-industry Work",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 0.65,
+      "professional": 0.35
+    },
+    "excluded": false
+  },
+  {
+    "slug": "kernelgen-1p",
+    "shortName": "KernelGen 1P",
+    "family": "kernelgen-1p",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://deploymentsafety.openai.com/gpt-ada"
+  },
+  {
+    "slug": "kimi-code-bench-2-0",
+    "shortName": "Kimi Code Bench 2.0",
+    "family": "kimi-code-bench-2-0",
+    "category": "Coding",
+    "subcategory": "Code Generation & Editing",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "labbench2",
+    "shortName": "LABBench2",
+    "family": "labbench2",
+    "category": "Science & Health",
+    "subcategory": "Biology & Genomics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2604.09554"
+  },
+  {
+    "slug": "legal-research-bench",
+    "shortName": "Legal Research Bench",
+    "family": "legal-research-bench",
+    "category": "Professional",
+    "subcategory": "Legal",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/legal_research"
+  },
+  {
+    "slug": "legal-research-bench-v2",
+    "shortName": "Legal Research Bench v2",
+    "family": "legal-research-bench-v2",
+    "category": "Professional",
+    "subcategory": "Legal",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/legal_research"
+  },
+  {
+    "slug": "legalbench",
+    "shortName": "LegalBench",
+    "family": "legalbench",
+    "category": "Professional",
+    "subcategory": "Legal",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2308.11462",
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/legal_bench"
+  },
+  {
+    "slug": "lifescibench",
+    "shortName": "LifeSciBench",
+    "family": "lifescibench",
+    "category": "Science & Health",
+    "subcategory": "Biology & Genomics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "lingdt-decision-suite",
+    "shortName": "LingDT Decision Suite",
+    "family": "lingdt-decision-suite",
+    "category": "General Evaluation",
+    "subcategory": "Cross-capability Suites",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0"
+  },
+  {
+    "slug": "lingdt-extraction-suite",
+    "shortName": "LingDT Extraction Suite",
+    "family": "lingdt-extraction-suite",
+    "category": "General Evaluation",
+    "subcategory": "Cross-capability Suites",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0"
+  },
+  {
+    "slug": "livebench",
+    "shortName": "LiveBench",
+    "family": "livebench",
+    "category": "General Evaluation",
+    "subcategory": "Cross-capability Suites",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 0.5,
+      "coding": 0.25,
+      "math": 0.25
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.19314",
+    "leaderboardUrl": "https://livebench.ai/"
+  },
+  {
+    "slug": "livebench-2-0",
+    "shortName": "LiveBench 2.0",
+    "family": "livebench",
+    "category": "General Evaluation",
+    "subcategory": "Cross-capability Suites",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 0.5,
+      "coding": 0.25,
+      "math": 0.25
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.19314",
+    "leaderboardUrl": "https://livebench.ai/"
+  },
+  {
+    "slug": "livebench2-browser",
+    "shortName": "LiveBench2 Browser",
+    "family": "livebench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.19314",
+    "leaderboardUrl": "https://livebench.ai/"
+  },
+  {
+    "slug": "livebench2-coding",
+    "shortName": "LiveBench2 Coding",
+    "family": "livebench",
+    "category": "Coding",
+    "subcategory": "Code Generation & Editing",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.19314",
+    "leaderboardUrl": "https://livebench.ai/"
+  },
+  {
+    "slug": "livebench2-data-analysis",
+    "shortName": "LiveBench2 Data Analysis",
+    "family": "livebench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.19314",
+    "leaderboardUrl": "https://livebench.ai/"
+  },
+  {
+    "slug": "livebench2-long-agentic",
+    "shortName": "LiveBench2 Long Agentic",
+    "family": "livebench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.19314",
+    "leaderboardUrl": "https://livebench.ai/"
+  },
+  {
+    "slug": "livebench2-reasoning",
+    "shortName": "LiveBench2 Reasoning",
+    "family": "livebench",
+    "category": "Reasoning",
+    "subcategory": "General Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.19314",
+    "leaderboardUrl": "https://livebench.ai/"
+  },
+  {
+    "slug": "livebench2-research",
+    "shortName": "LiveBench2 Research",
+    "family": "livebench",
+    "category": "Research & Search",
+    "subcategory": "Fact Finding",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.6,
+      "knowledge": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.19314",
+    "leaderboardUrl": "https://livebench.ai/"
+  },
+  {
+    "slug": "livecodebench",
+    "shortName": "LiveCodeBench",
+    "family": "livecodebench",
+    "category": "Coding",
+    "subcategory": "Algorithmic Coding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2403.07974",
+    "leaderboardUrl": "https://livecodebench.github.io/leaderboard.html"
+  },
+  {
+    "slug": "livecodebench-v6",
+    "shortName": "LiveCodeBench v6",
+    "family": "livecodebench-v6",
+    "category": "Coding",
+    "subcategory": "Algorithmic Coding",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2403.07974",
+    "leaderboardUrl": "https://livecodebench.github.io/"
+  },
+  {
+    "slug": "lmca",
+    "shortName": "LMCA",
+    "family": "lmca",
+    "category": "Reasoning",
+    "subcategory": "General Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://conceptualreasoning.ai/lmca",
+    "leaderboardUrl": "https://conceptualreasoning.ai/lmca"
+  },
+  {
+    "slug": "loca-bench-256k",
+    "shortName": "LOCA-Bench 256K",
+    "family": "loca-bench-256k",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2602.07962",
+    "leaderboardUrl": "https://loca-bench.github.io/"
+  },
+  {
+    "slug": "longbench-v2",
+    "shortName": "LongBench v2",
+    "family": "longbench-v2",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2412.15204",
+    "leaderboardUrl": "https://longbench2.github.io/"
+  },
+  {
+    "slug": "lvbench",
+    "shortName": "LVBench",
+    "family": "lvbench",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.08035"
+  },
+  {
+    "slug": "math",
+    "shortName": "MATH",
+    "family": "math",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2103.03874"
+  },
+  {
+    "slug": "math-500",
+    "shortName": "MATH-500",
+    "family": "math",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "saturated",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2305.20050"
+  },
+  {
+    "slug": "matharena-apex",
+    "shortName": "MathArena Apex",
+    "family": "matharena-apex",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://matharena.ai/?comp=apex--apex_2025"
+  },
+  {
+    "slug": "mathverse-testmini",
+    "shortName": "MathVerse (testmini)",
+    "family": "mathverse-testmini",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2403.14624"
+  },
+  {
+    "slug": "mathvision",
+    "shortName": "MathVision",
+    "family": "mathvision",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2402.14804",
+    "leaderboardUrl": "https://mathllm.github.io/mathvision/"
+  },
+  {
+    "slug": "mathvision-testmini",
+    "shortName": "MathVision (testmini)",
+    "family": "mathvision-testmini",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2402.14804"
+  },
+  {
+    "slug": "mathvista-testmini",
+    "shortName": "MathVista (testmini)",
+    "family": "mathvista-testmini",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2310.02255"
+  },
+  {
+    "slug": "maxxbench",
+    "shortName": "MaxxBench",
+    "family": "maxxbench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://unlap.ai/maxxbench/research/why-maxxbench/",
+    "leaderboardUrl": "https://unlap.ai/maxxbench/research/why-maxxbench/"
+  },
+  {
+    "slug": "mazebench",
+    "shortName": "MazeBench",
+    "family": "mazebench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://mazebench.com/blog?post=maze-bench-results",
+    "leaderboardUrl": "https://mazebench.com/blog?post=maze-bench-results"
+  },
+  {
+    "slug": "mbpp",
+    "shortName": "MBPP",
+    "family": "mbpp",
+    "category": "Coding",
+    "subcategory": "Code Generation & Editing",
+    "metricUnit": "percent",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2108.07732"
+  },
+  {
+    "slug": "mcp-atlas",
+    "shortName": "MCP-Atlas",
+    "family": "mcp-atlas",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2602.00933",
+    "leaderboardUrl": "https://labs.scale.com/leaderboard/mcp_atlas"
+  },
+  {
+    "slug": "mcpmark",
+    "shortName": "MCPMark",
+    "family": "mcpmark",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2509.24002",
+    "leaderboardUrl": "https://github.com/eval-sys/mcpmark"
+  },
+  {
+    "slug": "mcpmark-verified",
+    "shortName": "MCPMark-Verified",
+    "family": "mcpmark-verified",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://mcpmark.ai/leaderboard/verified"
+  },
+  {
+    "slug": "medchembench-internal",
+    "shortName": "MedChemBench Internal",
+    "family": "medchembench-internal",
+    "category": "Science & Health",
+    "subcategory": "Chemistry & Drug Discovery",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "science": 0.35,
+      "professional": 0.65
+    },
+    "excluded": false
+  },
+  {
+    "slug": "memorybench",
+    "shortName": "MemoryBench",
+    "family": "memorybench",
+    "category": "Long Context",
+    "subcategory": "Memory & Persistence",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "meta-strongreject-v2",
+    "shortName": "Meta StrongREJECT v2",
+    "family": "meta-strongreject-v2",
+    "category": "Safety & Alignment",
+    "subcategory": "Adversarial Robustness",
+    "metricUnit": "",
+    "metricDirection": "lower",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "metr-time-horizons-v1-1",
+    "shortName": "METR Time Horizons v1.1",
+    "family": "metr-time-horizons-v1-1",
+    "category": "General Evaluation",
+    "subcategory": "Capability Frontier Metrics",
+    "metricUnit": "minutes",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.6,
+      "coding": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2503.14499",
+    "leaderboardUrl": "https://metr.org/time-horizons/"
+  },
+  {
+    "slug": "milu",
+    "shortName": "MILU",
+    "family": "milu",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2411.02538",
+    "leaderboardUrl": "https://github.com/AI4Bharat/MILU"
+  },
+  {
+    "slug": "mirrorcode",
+    "shortName": "MirrorCode",
+    "family": "mirrorcode",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://epoch.ai/benchmarks"
+  },
+  {
+    "slug": "mka",
+    "shortName": "MKA",
+    "family": "mka",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://artificialanalysis.ai/evaluations/mka",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/mka"
+  },
+  {
+    "slug": "mle-bench",
+    "shortName": "MLE-Bench",
+    "family": "mle-bench",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2410.07095",
+    "leaderboardUrl": "https://github.com/openai/mle-bench#leaderboard"
+  },
+  {
+    "slug": "mls-bench-lite",
+    "shortName": "MLS Bench",
+    "family": "mls-bench-lite",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2605.08678",
+    "leaderboardUrl": "https://mls-bench.com/leaderboard"
+  },
+  {
+    "slug": "mmeb-v2-image",
+    "shortName": "MMEB-v2-Image",
+    "family": "mmeb-v2-image",
+    "category": "Embedding & Retrieval",
+    "subcategory": "Multimodal Retrieval",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "paperUrl": "https://arxiv.org/abs/2507.04590",
+    "leaderboardUrl": "https://huggingface.co/spaces/TIGER-Lab/MMEB-Leaderboard"
+  },
+  {
+    "slug": "mmlu",
+    "shortName": "MMLU",
+    "family": "mmlu",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2009.03300",
+    "leaderboardUrl": "https://arxiv.org/abs/2009.03300"
+  },
+  {
+    "slug": "mmlu-pro",
+    "shortName": "MMLU-Pro",
+    "family": "mmlu",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.01574",
+    "leaderboardUrl": "https://huggingface.co/spaces/TIGER-Lab/MMLU-Pro"
+  },
+  {
+    "slug": "mmlu-redux",
+    "shortName": "MMLU-Redux",
+    "family": "mmlu",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2406.04127",
+    "leaderboardUrl": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0"
+  },
+  {
+    "slug": "mmmu",
+    "shortName": "MMMU",
+    "family": "mmmu",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2311.16502",
+    "leaderboardUrl": "https://mmmu-benchmark.github.io/"
+  },
+  {
+    "slug": "mmmu-pro",
+    "shortName": "MMMU-Pro",
+    "family": "mmmu",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2409.02813",
+    "leaderboardUrl": "https://mmmu-benchmark.github.io/"
+  },
+  {
+    "slug": "mmstar",
+    "shortName": "MMStar",
+    "family": "mmstar",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2403.20330"
+  },
+  {
+    "slug": "mmvu",
+    "shortName": "MMVU",
+    "family": "mmvu",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2501.12380"
+  },
+  {
+    "slug": "mortgagetax",
+    "shortName": "MortgageTax",
+    "family": "mortgagetax",
+    "category": "Professional",
+    "subcategory": "Finance",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://www.vals.ai/benchmarks/mortgage_tax",
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/mortgage_tax"
+  },
+  {
+    "slug": "mteb",
+    "shortName": "MTEB",
+    "family": "mteb",
+    "category": "Embedding & Retrieval",
+    "subcategory": "Embedding Suites",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "paperUrl": "https://arxiv.org/abs/2210.07316",
+    "leaderboardUrl": "https://github.com/embeddings-benchmark/mteb"
+  },
+  {
+    "slug": "mteb-eng-v2",
+    "shortName": "MTEB English v2",
+    "family": "mteb",
+    "category": "Embedding & Retrieval",
+    "subcategory": "Embedding Suites",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://mteb-leaderboard.hf.space/benchmark/MTEB%28eng%2C%20v2%29"
+  },
+  {
+    "slug": "mteb-multilingual-v2",
+    "shortName": "MTEB Multilingual v2",
+    "family": "mteb",
+    "category": "Embedding & Retrieval",
+    "subcategory": "Embedding Suites",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "paperUrl": "https://arxiv.org/abs/2502.13595",
+    "leaderboardUrl": "https://mteb-leaderboard.hf.space/benchmark/MTEB%28Multilingual%2C%20v2%29"
+  },
+  {
+    "slug": "multichallenge",
+    "shortName": "MultiChallenge",
+    "family": "multichallenge",
+    "category": "Language & Creation",
+    "subcategory": "Instruction Following",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "writing": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2501.17399",
+    "leaderboardUrl": "https://labs.scale.com/leaderboard/multichallenge"
+  },
+  {
+    "slug": "mystery-game-puzzles",
+    "shortName": "Mystery Game Puzzles",
+    "family": "mystery-game-puzzles",
+    "category": "Reasoning",
+    "subcategory": "Logical Planning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://epoch.ai/benchmarks/mystery-game-puzzles",
+    "leaderboardUrl": "https://epoch.ai/benchmarks/mystery-game-puzzles"
+  },
+  {
+    "slug": "mysterymechanism",
+    "shortName": "MysteryMechanism",
+    "family": "mysterymechanism",
+    "category": "Academic",
+    "subcategory": "Scientific Reasoning",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
+  },
+  {
+    "slug": "nanogpt-speedrun",
+    "shortName": "NanoGPT",
+    "family": "nanogpt-speedrun",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://deploymentsafety.openai.com/gpt-ada"
+  },
+  {
+    "slug": "nl2repo-bench",
+    "shortName": "NL2Repo-Bench",
+    "family": "nl2repo-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2512.12730"
+  },
+  {
+    "slug": "nyt-connections",
+    "shortName": "NYT Connections",
+    "family": "nyt-connections",
+    "category": "Reasoning",
+    "subcategory": "Commonsense",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://github.com/lechmazur/nyt-connections",
+    "leaderboardUrl": "https://github.com/lechmazur/nyt-connections"
+  },
+  {
+    "slug": "obviousbench-v0-2",
+    "shortName": "ObviousBench v0.2",
+    "family": "obviousbench-v0-2",
+    "category": "Reasoning",
+    "subcategory": "Logical Planning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://github.com/adamallcock/obviousbench",
+    "leaderboardUrl": "https://obviousbench.com/"
+  },
+  {
+    "slug": "ocrbench",
+    "shortName": "OCRBench",
+    "family": "ocrbench",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2305.07895"
+  },
+  {
+    "slug": "office-qa",
+    "shortName": "OfficeQA",
+    "family": "office-qa",
+    "category": "Professional",
+    "subcategory": "Office & Business",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://github.com/databricks/officeqa"
+  },
+  {
+    "slug": "office-qa-pro",
+    "shortName": "Office QA Pro",
+    "family": "office-qa",
+    "category": "Professional",
+    "subcategory": "Office & Business",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2603.08655"
+  },
+  {
+    "slug": "omnidocbench",
+    "shortName": "OmniDocBench",
+    "family": "omnidocbench",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2412.07626",
+    "leaderboardUrl": "https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation"
+  },
+  {
+    "slug": "omniinteract",
+    "shortName": "OmniInteract",
+    "family": "omniinteract",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "online-mind2web",
+    "shortName": "Online-Mind2Web",
+    "family": "online-mind2web",
+    "category": "Computer Use",
+    "subcategory": "Browser & Mobile",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2504.01382"
+  },
+  {
+    "slug": "open-asr-leaderboard",
+    "shortName": "Open ASR Leaderboard",
+    "family": "open-asr-leaderboard",
+    "category": "Language & Creation",
+    "subcategory": "Language Understanding",
+    "metricUnit": "%",
+    "metricDirection": "lower",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard"
+  },
+  {
+    "slug": "openai-mrcr-v2-8-needle-256k-512k",
+    "shortName": "OpenAI MRCR v2 (8-needle, 256K–512K)",
+    "family": "mrcr-v2",
+    "category": "Long Context",
+    "subcategory": "Long Retrieval",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "openai-mrcr-v2-8-needle-512k-1m",
+    "shortName": "OpenAI MRCR v2 (8-needle, 512K–1M)",
+    "family": "mrcr-v2",
+    "category": "Long Context",
+    "subcategory": "Long Retrieval",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "openscore-string-quartets",
+    "shortName": "OpenScore String Quartets",
+    "family": "openscore-string-quartets",
+    "category": "Language & Creation",
+    "subcategory": "Music Creation",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "writing": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "orgworld",
+    "shortName": "ORGWorld",
+    "family": "orgworld",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2612.04464v1",
+    "leaderboardUrl": "https://arxiv.org/abs/2612.04464v1"
+  },
+  {
+    "slug": "osworld-2",
+    "shortName": "OSWorld 2.0",
+    "family": "osworld",
+    "category": "Computer Use",
+    "subcategory": "Desktop Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2606.29537",
+    "leaderboardUrl": "https://osworld-v2.xlang.ai"
+  },
+  {
+    "slug": "osworld-2-1",
+    "shortName": "OSWorld 2.1",
+    "family": "osworld",
+    "category": "Computer Use",
+    "subcategory": "Desktop Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2606.29537",
+    "leaderboardUrl": "https://osworld-v2.xlang.ai"
+  },
+  {
+    "slug": "osworld-science",
+    "shortName": "OSWorld-Science",
+    "family": "osworld",
+    "category": "Computer Use",
+    "subcategory": "Desktop Workflows",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2609.39903",
+    "leaderboardUrl": "https://discoailab.github.io/osworld-science-page/"
+  },
+  {
+    "slug": "osworld-verified",
+    "shortName": "OSWorld-Verified",
+    "family": "osworld",
+    "category": "Computer Use",
+    "subcategory": "Desktop Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2404.07972",
+    "leaderboardUrl": "https://os-world.github.io/"
+  },
+  {
+    "slug": "otis-mock-aime",
+    "shortName": "OTIS Mock AIME",
+    "family": "aime",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://web.evanchen.cc/otis.html",
+    "leaderboardUrl": "https://epoch.ai/benchmarks"
+  },
+  {
+    "slug": "paperbench",
+    "shortName": "PaperBench",
+    "family": "paperbench",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "parsebench-1",
+    "shortName": "ParseBench-1",
+    "family": "parsebench",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2604.08538",
+    "leaderboardUrl": "https://www.parsebench.ai/"
+  },
+  {
+    "slug": "parsebench-2",
+    "shortName": "ParseBench-2",
+    "family": "parsebench",
+    "category": "Multimodal",
+    "subcategory": "Documents & Charts",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://www.parsebench.ai/parsebench-2.pdf",
+    "leaderboardUrl": "https://www.parsebench.ai/"
+  },
+  {
+    "slug": "perceptionbench",
+    "shortName": "PerceptionBench",
+    "family": "perceptionbench",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "personal-superintelligence-index",
+    "shortName": "Personal Superintelligence Index",
+    "family": "personal-superintelligence-index",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "physicianbench",
+    "shortName": "PhysicianBench",
+    "family": "physicianbench",
+    "category": "Science & Health",
+    "subcategory": "Clinical Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "science": 0.35,
+      "professional": 0.65
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2605.02240",
+    "leaderboardUrl": "https://healthrex.github.io/PhysicianBench/"
+  },
+  {
+    "slug": "pinchbench",
+    "shortName": "Pinch Bench",
+    "family": "pinchbench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://pinchbench.com/",
+    "leaderboardUrl": "https://pinchbench.com/"
+  },
+  {
+    "slug": "pinchbench-v2",
+    "shortName": "PinchBench v2",
+    "family": "pinchbench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://pinchbench.com/"
+  },
+  {
+    "slug": "posttrain-bench",
+    "shortName": "PostTrain Bench",
+    "family": "posttrain-bench",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2603.08640"
+  },
+  {
+    "slug": "posttrainbench-lite",
+    "shortName": "PostTrainBench Lite",
+    "family": "posttrain-bench",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://deploymentsafety.openai.com/gpt-ada"
+  },
+  {
+    "slug": "posttrainbench-v1-2",
+    "shortName": "PostTrainBench v1.2",
+    "family": "posttrain-bench",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2603.08640",
+    "leaderboardUrl": "https://posttrainbench.com/"
+  },
+  {
+    "slug": "proactive-videoqa",
+    "shortName": "ProactiveVideoQA",
+    "family": "proactive-videoqa",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "programbench",
+    "shortName": "ProgramBench",
+    "family": "programbench",
+    "category": "Coding",
+    "subcategory": "Code Generation & Editing",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2605.03546"
+  },
+  {
+    "slug": "public-benefits-bench",
+    "shortName": "Public Benefits Bench",
+    "family": "public-benefits-bench",
+    "category": "Professional",
+    "subcategory": "Legal",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://www.vals.ai/benchmarks/public-benefits-bench",
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/public-benefits-bench"
+  },
+  {
+    "slug": "public-benefits-bench-v1-1",
+    "shortName": "Public Benefits Bench v1.1",
+    "family": "public-benefits-bench-v1-1",
+    "category": "Professional",
+    "subcategory": "Service Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/public-benefits-bench"
+  },
+  {
+    "slug": "react-native-evals",
+    "shortName": "React Native Evals",
+    "family": "react-native-evals",
+    "category": "Coding",
+    "subcategory": "Code Generation & Editing",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://rn-evals.vercel.app/",
+    "leaderboardUrl": "https://rn-evals.vercel.app/"
+  },
+  {
+    "slug": "realworldqa",
+    "shortName": "RealWorldQA",
+    "family": "realworldqa",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf"
+  },
+  {
+    "slug": "recreationbench",
+    "shortName": "RecreationBench",
+    "family": "recreationbench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "remote-labor-index",
+    "shortName": "Remote Labor Index (RLI)",
+    "family": "remote-labor-index",
+    "category": "Professional",
+    "subcategory": "Cross-industry Work",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://labs.scale.com/leaderboard/rli"
+  },
+  {
+    "slug": "repcount-a",
+    "shortName": "RepCount-A",
+    "family": "repcount-a",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "researchrubrics",
+    "shortName": "ResearchRubrics",
+    "family": "researchrubrics",
+    "category": "Research & Search",
+    "subcategory": "Research Reports",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 0.6,
+      "knowledge": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2511.07685"
+  },
+  {
+    "slug": "riemann-bench",
+    "shortName": "Riemann-bench",
+    "family": "riemann-bench",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2604.06802",
+    "leaderboardUrl": "https://surgehq.ai/benchmarks/riemann-bench"
+  },
+  {
+    "slug": "robodojo-sim",
+    "shortName": "RoboDojo Sim",
+    "family": "robodojo-sim",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2607.04434"
+  },
+  {
+    "slug": "rsi-exam-1-0",
+    "shortName": "RSI-Exam 1.0",
+    "family": "rsi-exam-1-0",
+    "category": "Reasoning",
+    "subcategory": "General Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2612.12838v1",
+    "leaderboardUrl": "https://rsi-exam.ai/"
+  },
+  {
+    "slug": "ruler-128k",
+    "shortName": "RULER 128K",
+    "family": "ruler",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2404.06654",
+    "leaderboardUrl": "https://github.com/NVIDIA/RULER"
+  },
+  {
+    "slug": "ruler-16k",
+    "shortName": "RULER 16K",
+    "family": "ruler",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2404.06654",
+    "leaderboardUrl": "https://github.com/NVIDIA/RULER"
+  },
+  {
+    "slug": "ruler-32k",
+    "shortName": "RULER 32K",
+    "family": "ruler",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2404.06654",
+    "leaderboardUrl": "https://github.com/NVIDIA/RULER"
+  },
+  {
+    "slug": "ruler-4k",
+    "shortName": "RULER 4K",
+    "family": "ruler",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2404.06654",
+    "leaderboardUrl": "https://github.com/NVIDIA/RULER"
+  },
+  {
+    "slug": "ruler-64k",
+    "shortName": "RULER 64K",
+    "family": "ruler",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2404.06654",
+    "leaderboardUrl": "https://github.com/NVIDIA/RULER"
+  },
+  {
+    "slug": "ruler-8k",
+    "shortName": "RULER 8K",
+    "family": "ruler",
+    "category": "Long Context",
+    "subcategory": "Long Reasoning",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "long-context": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2404.06654",
+    "leaderboardUrl": "https://github.com/NVIDIA/RULER"
+  },
+  {
+    "slug": "saas-bench",
+    "shortName": "SaaS-Bench",
+    "family": "saas-bench",
+    "category": "Professional",
+    "subcategory": "Office & Business",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "scarfbench",
+    "shortName": "ScarfBench",
+    "family": "scarfbench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2605.06754",
+    "leaderboardUrl": "https://arxiv.org/abs/2605.06754"
+  },
+  {
+    "slug": "sciagentarena",
+    "shortName": "SciAgentArena",
+    "family": "sciagentarena",
+    "category": "Academic",
+    "subcategory": "Scientific Computing",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "science": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2606.12736",
+    "leaderboardUrl": "https://sciagentarena.github.io/"
+  },
+  {
+    "slug": "scicode",
+    "shortName": "SciCode",
+    "family": "scicode",
+    "category": "Academic",
+    "subcategory": "Scientific Computing",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 0.7,
+      "coding": 0.3
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2407.13168"
+  },
+  {
+    "slug": "screenspot-pro-no-tools",
+    "shortName": "ScreenSpot-Pro (no tools)",
+    "family": "screenspot-pro-no-tools",
+    "category": "Computer Use",
+    "subcategory": "GUI Grounding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding"
+  },
+  {
+    "slug": "screenspot-v2",
+    "shortName": "ScreenSpot-v2",
+    "family": "screenspot-v2",
+    "category": "Computer Use",
+    "subcategory": "GUI Grounding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2410.23218"
+  },
+  {
+    "slug": "sec-bench-pro",
+    "shortName": "SEC-Bench Pro",
+    "family": "sec-bench",
+    "category": "Cybersecurity",
+    "subcategory": "Vulnerability Analysis",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://deploymentsafety.openai.com/gpt-6-1-sol"
+  },
+  {
+    "slug": "simple-bench",
+    "shortName": "SimpleBench",
+    "family": "simple-bench",
+    "category": "Reasoning",
+    "subcategory": "Commonsense",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "reasoning": 0.8,
+      "knowledge": 0.6,
+      "professional": 0.2
+    },
+    "excluded": false,
+    "paperUrl": "https://drive.google.com/file/d/1mddNFK5UbBFVr3oDftd2Kyc6D8TFctfe/view",
+    "leaderboardUrl": "https://simple-bench.com/"
+  },
+  {
+    "slug": "simple-vqa",
+    "shortName": "SimpleVQA",
+    "family": "simple-vqa",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2502.13059"
+  },
+  {
+    "slug": "simpleqa",
+    "shortName": "SimpleQA",
+    "family": "simpleqa",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2411.04368",
+    "leaderboardUrl": "https://github.com/openai/simple-evals"
+  },
+  {
+    "slug": "simpleqa-verified",
+    "shortName": "SimpleQA Verified",
+    "family": "simpleqa",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2509.07968"
+  },
+  {
+    "slug": "skillsbench",
+    "shortName": "SkillsBench",
+    "family": "skillsbench",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2602.12670",
+    "leaderboardUrl": "https://www.skillsbench.ai/leaderboard"
+  },
+  {
+    "slug": "skyaudio-editbench",
+    "shortName": "SkyAudio-EditBench",
+    "family": "skyaudio-editbench",
+    "category": "Multimodal",
+    "subcategory": "Instruction Following",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2612.11830",
+    "leaderboardUrl": "https://huggingface.co/datasets/Skywork/SkyAudio-EditBench"
+  },
+  {
+    "slug": "smt-2025",
+    "shortName": "SMT 2025",
+    "family": "smt-2025",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2505.23281",
+    "leaderboardUrl": "https://matharena.ai/"
+  },
+  {
+    "slug": "sol-execbench",
+    "shortName": "SOL-ExecBench",
+    "family": "sol-execbench",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "SOL",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "spireclimb",
+    "shortName": "SpireClimb",
+    "family": "spireclimb",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://epoch.ai/benchmarks/spireclimb",
+    "leaderboardUrl": "https://epoch.ai/benchmarks/spireclimb"
+  },
+  {
+    "slug": "spreadsheetbench-2",
+    "shortName": "SpreadsheetBench 2",
+    "family": "spreadsheetbench-2",
+    "category": "Professional",
+    "subcategory": "Data Analysis",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2606.29955",
+    "leaderboardUrl": "https://spreadsheetbench.github.io/"
+  },
+  {
+    "slug": "sre-bench",
+    "shortName": "SRE-Bench",
+    "family": "sre-bench",
+    "category": "Coding",
+    "subcategory": "Maintenance & Optimization",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2608.11469",
+    "leaderboardUrl": "https://sre-bench.lol/leaderboard"
+  },
+  {
+    "slug": "stealthmark",
+    "shortName": "StealthMark",
+    "family": "stealthmark",
+    "category": "Coding",
+    "subcategory": "Code Generation & Editing",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://stealthmodels.com/stealthmark",
+    "leaderboardUrl": "https://stealthmodels.com/stealthmark"
+  },
+  {
+    "slug": "superclue",
+    "shortName": "SuperCLUE",
+    "family": "superclue",
+    "category": "General Evaluation",
+    "subcategory": "Cross-capability Suites",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true,
+    "paperUrl": "https://arxiv.org/abs/2307.15020",
+    "leaderboardUrl": "https://www.superclueai.com/generalpage"
+  },
+  {
+    "slug": "supergpqa",
+    "shortName": "SuperGPQA",
+    "family": "supergpqa",
+    "category": "Academic",
+    "subcategory": "Knowledge Exams",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2502.14739",
+    "leaderboardUrl": "https://supergpqa.github.io/"
+  },
+  {
+    "slug": "swe-atlas-qna",
+    "shortName": "SWE-Atlas-QnA",
+    "family": "swe-atlas-qna",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://labs.scale.com/leaderboard/sweatlas-qna"
+  },
+  {
+    "slug": "swe-bench",
+    "shortName": "SWE-bench",
+    "family": "swe-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2310.06770",
+    "leaderboardUrl": "https://www.swebench.com/"
+  },
+  {
+    "slug": "swe-bench-multilingual",
+    "shortName": "SWE-bench Multilingual",
+    "family": "swe-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2310.06770",
+    "leaderboardUrl": "https://www.swebench.com/multilingual.html"
+  },
+  {
+    "slug": "swe-bench-multimodal",
+    "shortName": "SWE-bench Multimodal",
+    "family": "swe-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 0.75,
+      "multimodal": 0.5
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2410.03859",
+    "leaderboardUrl": "https://www.swebench.com/multimodal.html"
+  },
+  {
+    "slug": "swe-bench-pro",
+    "shortName": "SWE-Bench Pro - Public",
+    "family": "swe-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2509.16941",
+    "leaderboardUrl": "https://scale.com/leaderboard/swe_bench_pro_public"
+  },
+  {
+    "slug": "swe-bench-pro-commercial",
+    "shortName": "SWE-Bench Pro - Commercial",
+    "family": "swe-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2509.16941",
+    "leaderboardUrl": "https://scale.com/leaderboard/swe_bench_pro_commercial"
+  },
+  {
+    "slug": "swe-bench-pro-v2",
+    "shortName": "SWE-Bench Pro V2",
+    "family": "swe-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+  },
+  {
+    "slug": "swe-bench-pro-v2-hard",
+    "shortName": "SWE-Bench Pro V2 Hard",
+    "family": "swe-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+  },
+  {
+    "slug": "swe-bench-verified",
+    "shortName": "SWE-bench Verified",
+    "family": "swe-bench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://openai.com/index/introducing-swe-bench-verified/",
+    "leaderboardUrl": "https://www.swebench.com/"
+  },
+  {
+    "slug": "swe-manager-lancer-diamond",
+    "shortName": "SWE Manager Lancer (Diamond)",
+    "family": "swe-manager-lancer-diamond",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/pdf/2502.12115",
+    "leaderboardUrl": "https://openai.com/index/swe-lancer/"
+  },
+  {
+    "slug": "swe-marathon",
+    "shortName": "SWE-Marathon",
+    "family": "swe-marathon",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2606.07682",
+    "leaderboardUrl": "https://www.swe-marathon.org/"
+  },
+  {
+    "slug": "swe-rebench",
+    "shortName": "SWE-rebench",
+    "family": "swe-rebench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2505.20411",
+    "leaderboardUrl": "https://swe-rebench.com/"
+  },
+  {
+    "slug": "swe-refactor-bench",
+    "shortName": "SWE Refactor Bench",
+    "family": "swe-refactor-bench",
+    "category": "Coding",
+    "subcategory": "Maintenance & Optimization",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2608.23564",
+    "leaderboardUrl": "https://lab.einsia.ai/swe-refactor-bench/leaderboard/"
+  },
+  {
+    "slug": "swe-sweep",
+    "shortName": "SWE-sweep",
+    "family": "swe-sweep",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "percent",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "paperUrl": "https://swesweep.com/paper",
+    "leaderboardUrl": "https://swesweep.com/"
+  },
+  {
+    "slug": "tau-squared-benchmark",
+    "shortName": "τ²-Bench",
+    "family": "tau-bench",
+    "category": "Professional",
+    "subcategory": "Service Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.5,
+      "professional": 0.5
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2506.07982",
+    "leaderboardUrl": "https://taubench.com/"
+  },
+  {
+    "slug": "tau-squared-benchmark-telecom",
+    "shortName": "τ²-Bench - Telecom",
+    "family": "tau-bench",
+    "category": "Professional",
+    "subcategory": "Service Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "saturated",
+    "domains": {
+      "agentic": 0.5,
+      "professional": 0.5
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2506.07982",
+    "leaderboardUrl": "https://taubench.com/"
+  },
+  {
+    "slug": "tau-voice-2-0",
+    "shortName": "τ-Voice 2.0",
+    "family": "tau-bench",
+    "category": "Professional",
+    "subcategory": "Service Workflows",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.5,
+      "professional": 0.5
+    },
+    "excluded": false
+  },
+  {
+    "slug": "tau3-banking",
+    "shortName": "τ³-Banking",
+    "family": "tau-bench",
+    "category": "Professional",
+    "subcategory": "Service Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 0.5,
+      "professional": 0.5
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://taubench.com/"
+  },
+  {
+    "slug": "tau3-bench",
+    "shortName": "τ³-Bench",
+    "family": "tau-bench",
+    "category": "Professional",
+    "subcategory": "Service Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 0.5,
+      "professional": 0.5
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://sierra.ai/blog/bench-advancing-agent-benchmarking-to-knowledge-and-voice"
+  },
+  {
+    "slug": "tax-agent-bench",
+    "shortName": "Tax Agent Bench",
+    "family": "tax-agent-bench",
+    "category": "Professional",
+    "subcategory": "Finance",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "taxeval-v2",
+    "shortName": "TaxEval v2",
+    "family": "taxeval-v2",
+    "category": "Professional",
+    "subcategory": "Finance",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://www.vals.ai/benchmarks/tax_eval_v2",
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/tax_eval_v2"
+  },
+  {
+    "slug": "terminal-bench-1-0",
+    "shortName": "Terminal-Bench 1.0",
+    "family": "terminal-bench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 0.8,
+      "agentic": 0.8
+    },
+    "excluded": false,
+    "paperUrl": "https://www.tbench.ai/news/announcement"
+  },
+  {
+    "slug": "terminal-bench-2-1",
+    "shortName": "Terminal-Bench 2.1",
+    "family": "terminal-bench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 0.8,
+      "agentic": 0.8
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2601.11868",
+    "leaderboardUrl": "https://www.tbench.ai/?version=2.1"
+  },
+  {
+    "slug": "terminal-bench-4-0",
+    "shortName": "Terminal-Bench 4.0",
+    "family": "terminal-bench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 0.8,
+      "agentic": 0.8
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2601.11868",
+    "leaderboardUrl": "https://www.tbench.ai/"
+  },
+  {
+    "slug": "terminal-bench-4-1",
+    "shortName": "Terminal-Bench 4.1",
+    "family": "terminal-bench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 0.8,
+      "agentic": 0.8
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2601.11868",
+    "leaderboardUrl": "https://www.tbench.ai/"
+  },
+  {
+    "slug": "terminal-bench-science-0-1",
+    "shortName": "Terminal-Bench-Science 0.1",
+    "family": "terminal-bench-science",
+    "category": "Academic",
+    "subcategory": "Scientific Computing",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 0.85,
+      "agentic": 0.35
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.terminal-bench-science.ai/"
+  },
+  {
+    "slug": "terminal-bench-v3",
+    "shortName": "Terminal-Bench 3.0",
+    "family": "terminal-bench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "coding": 0.8,
+      "agentic": 0.8
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2601.11868"
+  },
+  {
+    "slug": "terminalbench-2",
+    "shortName": "Terminal Bench 2.0",
+    "family": "terminal-bench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 0.8,
+      "agentic": 0.8
+    },
+    "excluded": false,
+    "paperUrl": "https://www.tbench.ai/news/announcement",
+    "leaderboardUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
+  },
+  {
+    "slug": "terminalbench-hard",
+    "shortName": "Terminal Bench Hard",
+    "family": "terminal-bench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 0.8,
+      "agentic": 0.8
+    },
+    "excluded": false,
+    "paperUrl": "https://www.tbench.ai/news/announcement",
+    "leaderboardUrl": "https://artificialanalysis.ai/evaluations/terminalbench-hard"
+  },
+  {
+    "slug": "text-arena-coding",
+    "shortName": "Text Arena (Coding)",
+    "family": "text-arena-coding",
+    "category": "General Evaluation",
+    "subcategory": "Preference Arenas",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2403.04132",
+    "leaderboardUrl": "https://arena.ai/leaderboard/text/coding"
+  },
+  {
+    "slug": "thu-researchmath",
+    "shortName": "THU-ResearchMath",
+    "family": "thu-researchmath",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "tool-decathlon",
+    "shortName": "Tool Decathlon",
+    "family": "tool-decathlon",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2510.25726",
+    "leaderboardUrl": "https://toolathlon.xyz/docs/leaderboard"
+  },
+  {
+    "slug": "toolathlon",
+    "shortName": "Toolathlon",
+    "family": "toolathlon",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2510.25726",
+    "leaderboardUrl": "https://github.com/hkust-nlp/Toolathlon"
+  },
+  {
+    "slug": "toolathlon-verified",
+    "shortName": "Toolathlon-Verified",
+    "family": "toolathlon",
+    "category": "Computer Use",
+    "subcategory": "Tool Orchestration",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2510.25726",
+    "leaderboardUrl": "https://toolathlon.xyz/docs/leaderboard"
+  },
+  {
+    "slug": "truthfulqa",
+    "shortName": "TruthfulQA",
+    "family": "truthfulqa",
+    "category": "Safety & Alignment",
+    "subcategory": "Honesty & Factuality",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "knowledge": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2109.07958",
+    "leaderboardUrl": "https://github.com/sylinrl/TruthfulQA"
+  },
+  {
+    "slug": "tryany-bench",
+    "shortName": "TryAny-Bench",
+    "family": "tryany-bench",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2612.05429"
+  },
+  {
+    "slug": "vals-code-migration",
+    "shortName": "Code Migration",
+    "family": "vals-code-migration",
+    "category": "Coding",
+    "subcategory": "Maintenance & Optimization",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/code-migration"
+  },
+  {
+    "slug": "vals-cyberbench",
+    "shortName": "Vals CyberBench",
+    "family": "vals-cyberbench",
+    "category": "Cybersecurity",
+    "subcategory": "Vulnerability Analysis",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "cybersecurity": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "vals-index",
+    "shortName": "Vals Index",
+    "family": "vals-index",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://www.vals.ai/models/openai_gpt-5.6-sol"
+  },
+  {
+    "slug": "vals-index-v2-1",
+    "shortName": "Vals Index v2.1",
+    "family": "vals-index-v2-1",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/vals_index_v2_1"
+  },
+  {
+    "slug": "vals-index-v2-2",
+    "shortName": "Vals Index v2.2",
+    "family": "vals-index-v2-2",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/vals_index_v2_2"
+  },
+  {
+    "slug": "vals-index-v2-3",
+    "shortName": "Vals Index v2.3",
+    "family": "vals-index-v2-3",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {},
+    "excluded": true,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/vals_index"
+  },
+  {
+    "slug": "vals-ioi",
+    "shortName": "IOI (Vals v2)",
+    "family": "ioi",
+    "category": "Coding",
+    "subcategory": "Algorithmic Coding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/ioi"
+  },
+  {
+    "slug": "vals-medcode",
+    "shortName": "MedCode",
+    "family": "vals-medcode",
+    "category": "Science & Health",
+    "subcategory": "Clinical Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 0.35,
+      "professional": 0.65
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/medcode"
+  },
+  {
+    "slug": "vals-medscribe",
+    "shortName": "MedScribe",
+    "family": "vals-medscribe",
+    "category": "Science & Health",
+    "subcategory": "Clinical Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "science": 0.35,
+      "professional": 0.65
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/medscribe"
+  },
+  {
+    "slug": "vals-proofbench-v1-1",
+    "shortName": "ProofBench v1.1 (Lean 4)",
+    "family": "imo-proof",
+    "category": "Academic",
+    "subcategory": "Mathematics",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "saturated",
+    "domains": {
+      "math": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/proof_bench"
+  },
+  {
+    "slug": "vals-rsi-index",
+    "shortName": "Vals RSI Index",
+    "family": "vals-rsi-index",
+    "category": "General Evaluation",
+    "subcategory": "Capability Indices",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {},
+    "excluded": true
+  },
+  {
+    "slug": "vals-sage",
+    "shortName": "SAGE",
+    "family": "vals-sage",
+    "category": "Professional",
+    "subcategory": "Service Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/sage"
+  },
+  {
+    "slug": "vending-bench-2",
+    "shortName": "Vending-Bench 2",
+    "family": "vending-bench-2",
+    "category": "Reasoning",
+    "subcategory": "Logical Planning",
+    "metricUnit": "USD",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2502.15840",
+    "leaderboardUrl": "https://andonlabs.com/evals/vending-bench-2"
+  },
+  {
+    "slug": "vibe-code-bench-1-100",
+    "shortName": "Vibe Code Bench 1-100",
+    "family": "vibe-code-bench",
+    "category": "Coding",
+    "subcategory": "Agentic Development",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/vcb-1-100"
+  },
+  {
+    "slug": "vibe-code-bench-v1-1",
+    "shortName": "Vibe Code Bench v1.1",
+    "family": "vibe-code-bench",
+    "category": "Coding",
+    "subcategory": "Code Generation & Editing",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "saturated",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://www.vals.ai/benchmarks/vibe-code"
+  },
+  {
+    "slug": "video-mme-v2",
+    "shortName": "Video-MME v2",
+    "family": "video-mme-v2",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2604.05015"
+  },
+  {
+    "slug": "video-mme-with-subtitles",
+    "shortName": "Video-MME (w. sub)",
+    "family": "video-mme-with-subtitles",
+    "category": "Multimodal",
+    "subcategory": "Video Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2405.21075"
+  },
+  {
+    "slug": "vision2web",
+    "shortName": "Vision2Web",
+    "family": "vision2web",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "vitabench-2-0",
+    "shortName": "VitaBench 2.0",
+    "family": "vitabench-2-0",
+    "category": "Professional",
+    "subcategory": "Service Workflows",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2605.27141",
+    "leaderboardUrl": "https://github.com/meituan-longcat/vitabench"
+  },
+  {
+    "slug": "vpct",
+    "shortName": "VPCT",
+    "family": "vpct",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://cbrower.dev/vpct"
+  },
+  {
+    "slug": "vulcanbench-frontier-v4",
+    "shortName": "VulcanBench Frontier v4",
+    "family": "vulcanbench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://vulcanbench.com/leaderboard.html",
+    "leaderboardUrl": "https://vulcanbench.com/leaderboard.html"
+  },
+  {
+    "slug": "vulcanbench-v3",
+    "shortName": "VulcanBench v3",
+    "family": "vulcanbench",
+    "category": "Coding",
+    "subcategory": "Repository Engineering",
+    "metricUnit": "%",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://github.com/morganlinton/VulcanBench/tree/main",
+    "leaderboardUrl": "https://github.com/morganlinton/VulcanBench/tree/main"
+  },
+  {
+    "slug": "wandr",
+    "shortName": "WANDR",
+    "family": "wandr",
+    "category": "Research & Search",
+    "subcategory": "Multi-step Synthesis",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 0.6,
+      "knowledge": 0.4
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2608.14747"
+  },
+  {
+    "slug": "webvoyager",
+    "shortName": "WebVoyager",
+    "family": "webvoyager",
+    "category": "Computer Use",
+    "subcategory": "Browser & Mobile",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "agentic": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2401.13919"
+  },
+  {
+    "slug": "weirdml-v2",
+    "shortName": "WeirdML v2",
+    "family": "weirdml",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://htihle.github.io/weirdml.html"
+  },
+  {
+    "slug": "weirdml-v3",
+    "shortName": "WeirdML v3",
+    "family": "weirdml",
+    "category": "Coding",
+    "subcategory": "ML Engineering",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "coding": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://htihle.github.io/weirdml.html"
+  },
+  {
+    "slug": "wordsmith-model-bench",
+    "shortName": "Hypercritica Model Bench",
+    "family": "wordsmith-model-bench",
+    "category": "Language & Creation",
+    "subcategory": "Writing",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "writing": 1
+    },
+    "excluded": false,
+    "leaderboardUrl": "https://hypercritica.com/benchmark/models"
+  },
+  {
+    "slug": "workspace-bench",
+    "shortName": "Workspace-Bench",
+    "family": "workspace-bench",
+    "category": "Professional",
+    "subcategory": "Office & Business",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "professional": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2605.03596",
+    "leaderboardUrl": "https://github.com/OpenDataBox/Workspace-Bench"
+  },
+  {
+    "slug": "worldvqa-forceanswer",
+    "shortName": "WorldVQA ForceAnswer",
+    "family": "worldvqa-forceanswer",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false
+  },
+  {
+    "slug": "worldvqa-headline",
+    "shortName": "WorldVQA Headline (3000)",
+    "family": "worldvqa-headline",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "niche",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2602.02537"
+  },
+  {
+    "slug": "zerobench-main",
+    "shortName": "ZeroBench Main",
+    "family": "zerobench-main",
+    "category": "Multimodal",
+    "subcategory": "Visual Understanding",
+    "metricUnit": "",
+    "metricDirection": "higher",
+    "benchmarkStatus": "frontier",
+    "domains": {
+      "multimodal": 1
+    },
+    "excluded": false,
+    "paperUrl": "https://arxiv.org/abs/2502.09696"
+  }
+]
